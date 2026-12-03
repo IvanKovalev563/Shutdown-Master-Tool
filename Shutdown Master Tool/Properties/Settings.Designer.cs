@@ -49,7 +49,7 @@ namespace Shutdown_Master_Tool.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("000000")]
+        [global::System.Configuration.DefaultSettingValueAttribute("031226")]
         public string build {
             get {
                 return ((string)(this["build"]));

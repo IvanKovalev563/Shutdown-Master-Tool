@@ -9,7 +9,7 @@
       <Value Profile="(Default)">3584</Value>
     </Setting>
     <Setting Name="build" Type="System.String" Scope="User">
-      <Value Profile="(Default)">000000</Value>
+      <Value Profile="(Default)">031226</Value>
     </Setting>
     <Setting Name="language" Type="System.String" Scope="User">
       <Value Profile="(Default)">en</Value>

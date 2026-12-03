@@ -71,26 +71,18 @@ namespace Shutdown_Master_Tool
 
         public string verFormat()
         {
-            string buildDate = "100926"; // BUILD DATE    Format: [DDMMYY]
             string verString;
+            string buildDate = Properties.Settings.Default.build; // BUILD DATE    Format: [DDMMYY]
             Version version = Assembly.GetExecutingAssembly().GetName().Version;
             if(version.Major > 0)
-            {
                 verString = $"v{version.Major}.{version.Minor}.{version.Build}";
-            }
             else
             {
                 if(Properties.Settings.Default.language == "ru")
-                {
                     verString = $"v{version.ToString()} сборка {buildDate}";
-                }
                 else
-                {
                     verString = $"v{version.ToString()} build {buildDate}";
-                }
             }
-            Properties.Settings.Default.build = buildDate;
-            Properties.Settings.Default.Save();
             return verString;
         }
 
@@ -223,15 +215,12 @@ namespace Shutdown_Master_Tool
             progressBar.Enabled = false;
             comboBoxModes_SelectedIndexChanged(null, null);
             timer.Stop();
+            menuStrip.ImageScalingSize = new System.Drawing.Size(24, 24);
 
             if(Properties.Settings.Default.language == "ru")
-            {
                 языкLanguageToolStripMenuItem.SelectedIndex = 1;
-            }
             else
-            {
                 языкLanguageToolStripMenuItem.SelectedIndex = 0;
-            }
             setLanguage();
         }
 

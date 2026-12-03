@@ -60,7 +60,7 @@
             "Перезагрузка",
             "Перезагрузка в BIOS"});
             this.comboBoxModes.Location = new System.Drawing.Point(12, 53);
-            this.comboBoxModes.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.comboBoxModes.Margin = new System.Windows.Forms.Padding(2);
             this.comboBoxModes.Name = "comboBoxModes";
             this.comboBoxModes.Size = new System.Drawing.Size(286, 21);
             this.comboBoxModes.TabIndex = 4;
@@ -70,7 +70,7 @@
             // 
             this.progressBar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.progressBar.Location = new System.Drawing.Point(12, 93);
-            this.progressBar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.progressBar.Margin = new System.Windows.Forms.Padding(2);
             this.progressBar.MarqueeAnimationSpeed = 500;
             this.progressBar.Name = "progressBar";
             this.progressBar.Size = new System.Drawing.Size(395, 18);
@@ -82,7 +82,7 @@
             this.buttonApply.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.buttonApply.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.3F);
             this.buttonApply.Location = new System.Drawing.Point(302, 29);
-            this.buttonApply.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.buttonApply.Margin = new System.Windows.Forms.Padding(2);
             this.buttonApply.Name = "buttonApply";
             this.buttonApply.Size = new System.Drawing.Size(105, 41);
             this.buttonApply.TabIndex = 2;
@@ -107,7 +107,7 @@
             this.domainUpDown_Time.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.domainUpDown_Time.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.3F);
             this.domainUpDown_Time.Location = new System.Drawing.Point(149, 29);
-            this.domainUpDown_Time.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.domainUpDown_Time.Margin = new System.Windows.Forms.Padding(2);
             this.domainUpDown_Time.Name = "domainUpDown_Time";
             this.domainUpDown_Time.ReadOnly = true;
             this.domainUpDown_Time.Size = new System.Drawing.Size(147, 20);
@@ -171,7 +171,7 @@
             // 
             this.помощьToolStripMenuItem.Image = global::Shutdown_Master_Tool.Properties.Resources.help;
             this.помощьToolStripMenuItem.Name = "помощьToolStripMenuItem";
-            this.помощьToolStripMenuItem.Size = new System.Drawing.Size(158, 22);
+            this.помощьToolStripMenuItem.Size = new System.Drawing.Size(196, 38);
             this.помощьToolStripMenuItem.Text = "Помощь";
             this.помощьToolStripMenuItem.Click += new System.EventHandler(this.помощьToolStripMenuItem_Click);
             // 
@@ -179,7 +179,7 @@
             // 
             this.опрограммеToolStripMenuItem.Image = global::Shutdown_Master_Tool.Properties.Resources.about;
             this.опрограммеToolStripMenuItem.Name = "опрограммеToolStripMenuItem";
-            this.опрограммеToolStripMenuItem.Size = new System.Drawing.Size(158, 22);
+            this.опрограммеToolStripMenuItem.Size = new System.Drawing.Size(196, 38);
             this.опрограммеToolStripMenuItem.Text = "&О программе...";
             this.опрограммеToolStripMenuItem.Click += new System.EventHandler(this.опрограммеToolStripMenuItem_Click);
             // 
@@ -198,7 +198,7 @@
             "English (Английский)",
             "Русский (Russian)"});
             this.языкLanguageToolStripMenuItem.Name = "языкLanguageToolStripMenuItem";
-            this.языкLanguageToolStripMenuItem.Size = new System.Drawing.Size(359, 23);
+            this.языкLanguageToolStripMenuItem.Size = new System.Drawing.Size(170, 23);
             this.языкLanguageToolStripMenuItem.Text = "Язык (Language)";
             this.языкLanguageToolStripMenuItem.SelectedIndexChanged += new System.EventHandler(this.языкLanguageToolStripMenuItem_SelectedIndexChanged);
             // 
@@ -218,7 +218,7 @@
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.HelpButton = true;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.MaximizeBox = false;
             this.Name = "FormMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
